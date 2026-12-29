@@ -10,7 +10,7 @@ Uma casa em pixel art para os amigos, com voz por aproximação. Só entra quem 
 
 ## Programa para Windows
 
-1. Baixe o **Casa-Virtual-Windows.zip** na [página de downloads](https://github.com/conragod-web/casa-virtual-app/releases/latest).
+1. [**Baixe o Casa-Virtual-Windows.zip**](https://github.com/conragod-web/casa-virtual-app/raw/main/Casa-Virtual-Windows.zip) (146 MB).
 2. Extraia a pasta inteira. Abrir de dentro do zip não funciona.
 3. Abra **Casa Virtual.exe** e cole o link do convite.
 
